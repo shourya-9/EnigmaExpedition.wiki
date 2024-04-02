@@ -6,3 +6,5 @@ Welcome to the EnigmaExpedition wiki!
 <img width="1000" alt="image" src="https://github.com/shourya-9/EnigmaExpedition/assets/118407812/9dccb6f1-4704-4fac-84e9-abe6d276e833">
 
 <img width="1000" alt="image" src="https://github.com/shourya-9/EnigmaExpedition/assets/118407812/3e96b2bd-035b-494b-a8c4-d17b4d5a99a1">
+
+<img width="1000" alt="image" src="https://github.com/shourya-9/EnigmaExpedition/assets/118407812/d1dca32f-8a95-4237-a9cd-d2a4c4222bb1">
